@@ -1,0 +1,20 @@
+[features]
+seeds = false
+skip-lint = false
+
+[programs.localnet]
+security_01_signer = "5r1kMP3oyvQZjUXNjRBJNdw3oU3YMFkqDvgqkigjh87J"
+security_02_owner = "FKAFYKd17qkSNgHzpmhTCBBkx2CLnCFLKCns2yfNNf8n"
+security_03_pda = "GjFff6GgvsbHjzYV3KTDb5iskdCjCJYD6ezuZcsWxDDw"
+security_04_cpi = "Ek8zHhwc1XpG7ghNisPHj4mDvw24sXj4d2YYFT3fTwT4"
+security_05_validation = "Bzi8qzLX3CXBLHZDYfbRYjYcytxx5LajcC8xjHvKwGsx"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "Localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/security-tests.ts"
